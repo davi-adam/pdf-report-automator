@@ -1,0 +1,10 @@
+dados:
+  caminho_csv: "data/vendas.csv"
+
+relatorio:
+  nome_arquivo: "relatorio_vendas.pdf"
+  titulo: "Relatório de Vendas"
+
+graficos:
+  cor_barras_vertical: "#4C72B0"
+  cor_barras_horizontal: "#DD8452"

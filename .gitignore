@@ -1,0 +1,15 @@
+# Ambiente virtual
+venv/
+
+# Outputs gerados
+output/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos temporários
+get-pip.py
+
+# Editor
+.vscode/
